@@ -10,12 +10,9 @@ class Solution {
 
         int i = 0;
         while(!que.isEmpty()){
-            ans[que.remove()] = deck[i];
-            i++;
-            if(!que.isEmpty()){
-                int x = que.peek();
-                que.remove();
-                que.add(x);
+            ans[que.remove()] = deck[i++];
+            if(!que.isEmpty()){                
+                que.add(que.remove());
             }
         }
         return ans;
