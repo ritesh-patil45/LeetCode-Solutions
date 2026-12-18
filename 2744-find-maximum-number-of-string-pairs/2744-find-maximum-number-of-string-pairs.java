@@ -8,6 +8,7 @@ class Solution {
             String r = new StringBuilder(s).reverse().toString();
             if(set.contains(r)){
                 count++;
+                continue;
             }
             set.add(s);
         }
